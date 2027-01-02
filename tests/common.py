@@ -1,5 +1,4 @@
 # pylint: disable=missing-docstring,invalid-name
-from __future__ import annotations
 
 import asyncio
 from contextlib import contextmanager
